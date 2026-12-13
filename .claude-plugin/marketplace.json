@@ -1,0 +1,12 @@
+{
+  "name": "prompt-security-claude",
+  "owner": {
+    "name": "Honeycomb Labs LLC, dba Agale"
+  },
+  "plugins": [
+    {
+      "name": "prompt-security",
+      "source": "./"
+    }
+  ]
+}
